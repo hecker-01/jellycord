@@ -151,10 +151,6 @@ The status icons Discord shows are loaded from a pinned commit (`AssetBase` in `
 - IMDb / TMDB buttons, custom text templates, library allow/deny lists
 - Jellyfin 10.11 build
 
-## Credits
-
-The headless-sessions flow follows [mrzeappleGit/jellyfin-plugin-discord-presence](https://github.com/mrzeappleGit/jellyfin-plugin-discord-presence) (MIT), which first documented the endpoint's behaviour.
-
 ## License
 
 [GNU General Public License v3.0](LICENSE)
